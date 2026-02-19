@@ -1,0 +1,464 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <accessibilityOverrides isEnabled="YES"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Wellness Coach-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="FirstViewController" customModule="NoahKellinghausAssign2" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="beautiful-young-woman-running-green-park-sunny-summer-day" translatesAutoresizingMaskIntoConstraints="NO" id="5ek-w1-zxj">
+                                <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                            </imageView>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" text="Calories Today               Goal: 1800 kcal" translatesAutoresizingMaskIntoConstraints="NO" id="RWW-L7-XLW">
+                                <rect key="frame" x="46.666666666666657" y="262" width="300" height="95"/>
+                                <color key="backgroundColor" systemColor="systemCyanColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="300" id="WLo-al-dHN"/>
+                                    <constraint firstAttribute="height" constant="95" id="qvg-7d-nbC"/>
+                                </constraints>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="30"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" text="Steps Today                Goal: 5000 steps" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="yMh-Lx-9LF">
+                                <rect key="frame" x="46.666666666666657" y="382" width="300" height="95"/>
+                                <color key="backgroundColor" systemColor="systemIndigoColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="95" id="Jmc-KE-7sh"/>
+                                    <constraint firstAttribute="width" constant="300" id="W1w-VJ-Lyw"/>
+                                </constraints>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="30"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Yj0-29-T7f">
+                                <rect key="frame" x="71.666666666666686" y="748" width="250" height="44"/>
+                                <color key="backgroundColor" systemColor="systemOrangeColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="250" id="Rtd-4K-gW4"/>
+                                </constraints>
+                                <color key="tintColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" titleAlignment="center">
+                                    <attributedString key="attributedTitle">
+                                        <fragment content="Workout Schedule">
+                                            <attributes>
+                                                <font key="NSFont" metaFont="system" size="25"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                            </attributes>
+                                        </fragment>
+                                    </attributedString>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="workoutButton:" destination="BYZ-38-t0r" eventType="touchUpInside" id="cYi-Ne-GnP"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="soA-S3-xYn">
+                                <rect key="frame" x="71.666666666666686" y="685" width="250" height="43"/>
+                                <color key="backgroundColor" systemColor="systemYellowColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="250" id="d6o-GJ-m8j"/>
+                                </constraints>
+                                <color key="tintColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain">
+                                    <attributedString key="attributedTitle">
+                                        <fragment content="Meal Planner">
+                                            <attributes>
+                                                <font key="NSFont" size="25" name="Helvetica"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                            </attributes>
+                                        </fragment>
+                                    </attributedString>
+                                </buttonConfiguration>
+                                <connections>
+                                    <segue destination="ue3-Tx-8cj" kind="presentation" modalPresentationStyle="fullScreen" modalTransitionStyle="coverVertical" id="w17-Rk-u1N"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="yMh-Lx-9LF" firstAttribute="top" secondItem="RWW-L7-XLW" secondAttribute="bottom" constant="25" id="9aQ-re-OQh"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="5ek-w1-zxj" secondAttribute="trailing" id="C5q-eO-l0v"/>
+                            <constraint firstItem="yMh-Lx-9LF" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="LqU-72-KOR"/>
+                            <constraint firstItem="RWW-L7-XLW" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="100" id="XDV-rV-cbe"/>
+                            <constraint firstItem="Yj0-29-T7f" firstAttribute="top" secondItem="soA-S3-xYn" secondAttribute="bottom" constant="20" id="bgc-gB-sPd"/>
+                            <constraint firstAttribute="bottom" secondItem="Yj0-29-T7f" secondAttribute="bottom" constant="60" id="eAF-BL-F1q"/>
+                            <constraint firstItem="RWW-L7-XLW" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="htg-yg-jgQ"/>
+                            <constraint firstItem="5ek-w1-zxj" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" id="nuL-Wy-cUb"/>
+                            <constraint firstItem="Yj0-29-T7f" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="paQ-SM-COL"/>
+                            <constraint firstItem="5ek-w1-zxj" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="rNR-aA-G2M"/>
+                            <constraint firstAttribute="bottom" secondItem="5ek-w1-zxj" secondAttribute="bottom" id="wQl-Bc-Rm1"/>
+                            <constraint firstItem="soA-S3-xYn" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="znY-hY-2Mh"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Wellness Coach" id="VX1-K0-x5S"/>
+                    <connections>
+                        <outlet property="backgroundImage" destination="5ek-w1-zxj" id="rIo-hm-b9E"/>
+                        <outlet property="calLabel" destination="RWW-L7-XLW" id="isl-AI-mVz"/>
+                        <outlet property="plannerButton" destination="soA-S3-xYn" id="MnG-W6-af3"/>
+                        <outlet property="scheduleButton" destination="Yj0-29-T7f" id="hbL-FX-W7p"/>
+                        <outlet property="stepsLabel" destination="yMh-Lx-9LF" id="bgu-ce-5tz"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="962.59541984732823" y="-27.464788732394368"/>
+        </scene>
+        <!--Meal Panner-->
+        <scene sceneID="ilT-T7-Y9p">
+            <objects>
+                <viewController title="Meal Panner" id="ue3-Tx-8cj" customClass="SecondViewController" customModule="NoahKellinghausAssign2" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="96Z-FO-DfC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Foods (Calories)" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="6eb-6v-4jq">
+                                <rect key="frame" x="21.666666666666657" y="135" width="350" height="36"/>
+                                <color key="backgroundColor" red="0.96017705295691724" green="1" blue="0.20875517311746306" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="350" id="rW1-as-jW9"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="30"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Daily Activity" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1IX-ZY-VzK">
+                                <rect key="frame" x="21.666666666666657" y="309" width="350" height="36"/>
+                                <color key="backgroundColor" red="0.960177053" green="1" blue="0.2087551731" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="350" id="zJd-uz-dTa"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="30"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Meals (kcal)" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="ifN-Ad-MzW">
+                                <rect key="frame" x="21.666666666666657" y="191" width="350" height="34"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="350" id="oEi-0G-WbB"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Snacks (kcal)" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="0Bj-Oa-zA0">
+                                <rect key="frame" x="21.666666666666657" y="235" width="350" height="34"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="350" id="FqQ-Cl-HcF"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="0B3-Z5-p13">
+                                <rect key="frame" x="21.666666666666657" y="279" width="350" height="10"/>
+                                <color key="backgroundColor" systemColor="systemGray2Color"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="350" id="xdn-aX-c8F"/>
+                                    <constraint firstAttribute="height" constant="10" id="xif-1M-jhL"/>
+                                </constraints>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="DPb-5J-okh">
+                                <rect key="frame" x="21.666666666666657" y="453" width="350" height="10"/>
+                                <color key="backgroundColor" systemColor="systemGray2Color"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="10" id="8L7-Ul-T7Y"/>
+                                    <constraint firstAttribute="width" constant="350" id="L8b-lD-sz9"/>
+                                </constraints>
+                            </view>
+                            <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="e2f-qB-MbK">
+                                <rect key="frame" x="21.666666666666657" y="365" width="350" height="34"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Steps Today:" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="BH0-Ua-0Fj">
+                                        <rect key="frame" x="0.0" y="0.0" width="175" height="34"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="175" id="1pG-I0-vAx"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="jGU-Ew-3B6">
+                                        <rect key="frame" x="175" y="0.0" width="175" height="34"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="175" id="QoQ-WB-csj"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                        <textInputTraits key="textInputTraits"/>
+                                    </textField>
+                                </subviews>
+                            </stackView>
+                            <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="UyI-5S-81i">
+                                <rect key="frame" x="21.666666666666657" y="409" width="350" height="34"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Activity Minutes:" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="iWI-in-blB">
+                                        <rect key="frame" x="0.0" y="0.0" width="175" height="34"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="175" id="YbC-hr-Xap"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="rbY-Hp-CH2">
+                                        <rect key="frame" x="175" y="0.0" width="175" height="34"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="175" id="mI4-M4-2Jj"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                        <textInputTraits key="textInputTraits"/>
+                                    </textField>
+                                </subviews>
+                            </stackView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Simulate Today" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="eFs-pb-Cgm">
+                                <rect key="frame" x="21.666666666666657" y="468" width="350" height="24"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="350" id="J3z-iL-Vnd"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="20"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Waiting for input" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="XJX-pN-tNM">
+                                <rect key="frame" x="21.666666666666657" y="502" width="350" height="30"/>
+                                <color key="backgroundColor" red="0.82751764042213183" green="1" blue="0.87929910861040317" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="350" id="tG9-z9-ga7"/>
+                                    <constraint firstAttribute="height" constant="30" id="ydg-qq-MDt"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Todays Summary:" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="YTG-59-4YN">
+                                <rect key="frame" x="21.666666666666657" y="537" width="350" height="24"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="350" id="WFX-z8-AVp"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="20"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Tap simulate day to see results" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="iVU-rE-gdi">
+                                <rect key="frame" x="21.666666666666657" y="566" width="350" height="30"/>
+                                <color key="backgroundColor" red="0.82751764039999998" green="1" blue="0.87929910860000005" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="350" id="1N9-9A-PtK"/>
+                                    <constraint firstAttribute="height" constant="30" id="jlr-2i-7gk"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Steps Remaining:" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="wEV-22-cLt">
+                                <rect key="frame" x="21.666666666666657" y="601" width="350" height="24"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="350" id="PUf-dd-p7g"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="20"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Extra steps to balence: 0 (~0.0 miles)" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="0S8-p3-Chm">
+                                <rect key="frame" x="21.666666666666657" y="630" width="350" height="30"/>
+                                <color key="backgroundColor" red="0.82751764039999998" green="1" blue="0.87929910860000005" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="350" id="5Qf-ZD-7dM"/>
+                                    <constraint firstAttribute="height" constant="30" id="N0I-Ag-IEU"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="C6J-SE-eNV">
+                                <rect key="frame" x="21.666666666666657" y="670" width="350" height="35"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="35" id="1kH-BC-exD"/>
+                                    <constraint firstAttribute="width" constant="350" id="uVZ-mb-CNO"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Simulate Day" cornerStyle="medium">
+                                    <backgroundConfiguration key="background">
+                                        <color key="backgroundColor" systemColor="systemGreenColor"/>
+                                    </backgroundConfiguration>
+                                    <fontDescription key="titleFontDescription" type="system" weight="semibold" pointSize="25"/>
+                                    <color key="baseForegroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="simButton:" destination="ue3-Tx-8cj" eventType="touchUpInside" id="bYQ-Wx-x97"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tR4-Fx-NLw">
+                                <rect key="frame" x="0.0" y="0.0" width="393" height="70"/>
+                                <color key="backgroundColor" systemColor="systemGreenColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="70" id="7Mc-eH-F99"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="   Meal Planner" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="PEi-X5-XSc">
+                                <rect key="frame" x="0.0" y="70" width="393" height="50"/>
+                                <color key="backgroundColor" systemColor="systemGreenColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="50" id="8lx-C9-XuN"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" style="UICTFontTextStyleTitle0"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="aQu-Bo-JAa">
+                                <rect key="frame" x="21.666666666666657" y="755" width="350" height="35"/>
+                                <color key="backgroundColor" name="AccentColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="35" id="c0x-pW-RVc"/>
+                                    <constraint firstAttribute="width" constant="350" id="s1Z-tM-gHY"/>
+                                </constraints>
+                                <color key="tintColor" systemColor="systemBackgroundColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Exit" cornerStyle="medium">
+                                    <fontDescription key="titleFontDescription" type="system" weight="semibold" pointSize="25"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="exitSegue:" destination="ue3-Tx-8cj" eventType="touchUpInside" id="dAc-1c-7rn"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="rwr-Y9-rnh"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="DPb-5J-okh" firstAttribute="top" secondItem="UyI-5S-81i" secondAttribute="bottom" constant="10" id="21g-DJ-eRx"/>
+                            <constraint firstItem="iVU-rE-gdi" firstAttribute="centerX" secondItem="96Z-FO-DfC" secondAttribute="centerX" id="6pN-Uq-qc0"/>
+                            <constraint firstItem="eFs-pb-Cgm" firstAttribute="top" secondItem="DPb-5J-okh" secondAttribute="bottom" constant="5" id="7Kk-UT-HZ1"/>
+                            <constraint firstItem="tR4-Fx-NLw" firstAttribute="leading" secondItem="rwr-Y9-rnh" secondAttribute="leading" id="7Lz-RD-IYv"/>
+                            <constraint firstItem="tR4-Fx-NLw" firstAttribute="trailing" secondItem="rwr-Y9-rnh" secondAttribute="trailing" id="8Rg-7K-jVo"/>
+                            <constraint firstItem="0S8-p3-Chm" firstAttribute="top" secondItem="wEV-22-cLt" secondAttribute="bottom" constant="20" id="Bfj-rT-Kqe"/>
+                            <constraint firstItem="C6J-SE-eNV" firstAttribute="top" secondItem="0S8-p3-Chm" secondAttribute="bottom" constant="10" id="C0B-Rc-6rB"/>
+                            <constraint firstItem="wEV-22-cLt" firstAttribute="top" secondItem="iVU-rE-gdi" secondAttribute="bottom" constant="5" id="CMa-D1-5nr"/>
+                            <constraint firstItem="UyI-5S-81i" firstAttribute="centerX" secondItem="96Z-FO-DfC" secondAttribute="centerX" id="Cte-ks-9jU"/>
+                            <constraint firstItem="tR4-Fx-NLw" firstAttribute="top" secondItem="96Z-FO-DfC" secondAttribute="top" id="D0T-3j-NMc"/>
+                            <constraint firstItem="0Bj-Oa-zA0" firstAttribute="top" secondItem="ifN-Ad-MzW" secondAttribute="bottom" constant="10" id="D0X-2V-Akb"/>
+                            <constraint firstItem="1IX-ZY-VzK" firstAttribute="top" secondItem="0B3-Z5-p13" secondAttribute="bottom" constant="20" id="Jqa-bH-2ie"/>
+                            <constraint firstItem="aQu-Bo-JAa" firstAttribute="centerX" secondItem="96Z-FO-DfC" secondAttribute="centerX" id="KaL-6f-cQD"/>
+                            <constraint firstItem="PEi-X5-XSc" firstAttribute="leading" secondItem="rwr-Y9-rnh" secondAttribute="leading" id="KuJ-Co-cSi"/>
+                            <constraint firstItem="YTG-59-4YN" firstAttribute="centerX" secondItem="96Z-FO-DfC" secondAttribute="centerX" id="MfF-Iy-1ie"/>
+                            <constraint firstItem="e2f-qB-MbK" firstAttribute="centerX" secondItem="96Z-FO-DfC" secondAttribute="centerX" id="Nhg-GA-AWG"/>
+                            <constraint firstItem="ifN-Ad-MzW" firstAttribute="top" secondItem="6eb-6v-4jq" secondAttribute="bottom" constant="20" id="Nqh-31-gO2"/>
+                            <constraint firstItem="0B3-Z5-p13" firstAttribute="centerX" secondItem="96Z-FO-DfC" secondAttribute="centerX" id="Q5Q-YP-qkX"/>
+                            <constraint firstItem="0B3-Z5-p13" firstAttribute="top" secondItem="0Bj-Oa-zA0" secondAttribute="bottom" constant="10" id="RUD-Uj-BeT"/>
+                            <constraint firstItem="YTG-59-4YN" firstAttribute="top" secondItem="XJX-pN-tNM" secondAttribute="bottom" constant="5" id="RZ8-3X-0sp"/>
+                            <constraint firstItem="ifN-Ad-MzW" firstAttribute="centerX" secondItem="96Z-FO-DfC" secondAttribute="centerX" id="RrR-mr-4Qc"/>
+                            <constraint firstItem="UyI-5S-81i" firstAttribute="top" secondItem="e2f-qB-MbK" secondAttribute="bottom" constant="10" id="UMV-bl-flZ"/>
+                            <constraint firstItem="0S8-p3-Chm" firstAttribute="centerX" secondItem="96Z-FO-DfC" secondAttribute="centerX" id="X0D-Ua-jW8"/>
+                            <constraint firstItem="6eb-6v-4jq" firstAttribute="centerX" secondItem="96Z-FO-DfC" secondAttribute="centerX" id="X2d-mZ-u9f"/>
+                            <constraint firstItem="0Bj-Oa-zA0" firstAttribute="centerX" secondItem="96Z-FO-DfC" secondAttribute="centerX" id="Zg6-uS-ojW"/>
+                            <constraint firstItem="XJX-pN-tNM" firstAttribute="top" secondItem="eFs-pb-Cgm" secondAttribute="bottom" constant="10" id="aLs-nm-7Ex"/>
+                            <constraint firstItem="e2f-qB-MbK" firstAttribute="top" secondItem="1IX-ZY-VzK" secondAttribute="bottom" constant="20" id="aNg-8Y-peo"/>
+                            <constraint firstItem="DPb-5J-okh" firstAttribute="centerX" secondItem="96Z-FO-DfC" secondAttribute="centerX" id="bg9-nN-POT"/>
+                            <constraint firstItem="wEV-22-cLt" firstAttribute="centerX" secondItem="96Z-FO-DfC" secondAttribute="centerX" id="c3K-Sj-PcQ"/>
+                            <constraint firstItem="1IX-ZY-VzK" firstAttribute="centerX" secondItem="96Z-FO-DfC" secondAttribute="centerX" id="dxL-aM-lRI"/>
+                            <constraint firstItem="PEi-X5-XSc" firstAttribute="top" secondItem="tR4-Fx-NLw" secondAttribute="bottom" id="e3E-19-tWv"/>
+                            <constraint firstItem="0S8-p3-Chm" firstAttribute="top" secondItem="wEV-22-cLt" secondAttribute="bottom" constant="5" id="fhQ-eq-Lvg"/>
+                            <constraint firstItem="eFs-pb-Cgm" firstAttribute="centerX" secondItem="96Z-FO-DfC" secondAttribute="centerX" id="gz3-2p-q42"/>
+                            <constraint firstItem="PEi-X5-XSc" firstAttribute="trailing" secondItem="rwr-Y9-rnh" secondAttribute="trailing" id="kL0-vT-Ues"/>
+                            <constraint firstItem="iVU-rE-gdi" firstAttribute="top" secondItem="YTG-59-4YN" secondAttribute="bottom" constant="5" id="kxl-AW-pmi"/>
+                            <constraint firstItem="aQu-Bo-JAa" firstAttribute="top" secondItem="C6J-SE-eNV" secondAttribute="bottom" constant="50" id="siB-WZ-ide"/>
+                            <constraint firstItem="XJX-pN-tNM" firstAttribute="centerX" secondItem="96Z-FO-DfC" secondAttribute="centerX" id="tAq-i8-LLd"/>
+                            <constraint firstItem="C6J-SE-eNV" firstAttribute="centerX" secondItem="96Z-FO-DfC" secondAttribute="centerX" id="v72-R3-meg"/>
+                            <constraint firstItem="6eb-6v-4jq" firstAttribute="top" secondItem="PEi-X5-XSc" secondAttribute="bottom" constant="15" id="yDF-sp-dUk"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Meal Planner" largeTitleDisplayMode="always" id="2sG-jB-heB"/>
+                    <connections>
+                        <outlet property="activityInput" destination="rbY-Hp-CH2" id="ttK-W5-b7c"/>
+                        <outlet property="dailyTitle" destination="1IX-ZY-VzK" id="vDk-n6-F1C"/>
+                        <outlet property="foodsTitle" destination="6eb-6v-4jq" id="TGf-f7-MPI"/>
+                        <outlet property="mealsInput" destination="ifN-Ad-MzW" id="0Jn-mn-Y1d"/>
+                        <outlet property="simOutput" destination="XJX-pN-tNM" id="Vb5-v4-M19"/>
+                        <outlet property="snacksInput" destination="0Bj-Oa-zA0" id="wjp-W4-k5U"/>
+                        <outlet property="stepsInput" destination="jGU-Ew-3B6" id="0GD-hd-ecz"/>
+                        <outlet property="stepsOutput" destination="0S8-p3-Chm" id="wtz-Rt-qIk"/>
+                        <outlet property="summaryOutput" destination="iVU-rE-gdi" id="nyJ-cF-ggv"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="eyz-Bi-GIs" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1907.6335877862596" y="-27.464788732394368"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="QA5-J6-rg5">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="B3d-tO-iA9" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" multipleTouchEnabled="YES" contentMode="scaleToFill" id="YAa-0f-Fmq">
+                        <rect key="frame" x="0.0" y="118" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" systemColor="systemRedColor"/>
+                        <textAttributes key="titleTextAttributes">
+                            <fontDescription key="fontDescription" type="boldSystem" pointSize="30"/>
+                            <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <color key="textShadowColor" systemColor="systemRedColor"/>
+                        </textAttributes>
+                        <textAttributes key="largeTitleTextAttributes">
+                            <fontDescription key="fontDescription" type="boldSystem" pointSize="30"/>
+                            <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <color key="textShadowColor" systemColor="systemRedColor"/>
+                        </textAttributes>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="BYZ-38-t0r" kind="relationship" relationship="rootViewController" id="fXn-DQ-QbV"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="jtS-vA-DN3" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="247" y="-27"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="beautiful-young-woman-running-green-park-sunny-summer-day" width="4000" height="6000"/>
+        <namedColor name="AccentColor">
+            <color red="0.0" green="0.46000000000000002" blue="0.89000000000000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="labelColor">
+            <color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemCyanColor">
+            <color red="0.1960784314" green="0.67843137249999996" blue="0.90196078430000004" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemGray2Color">
+            <color red="0.68235294120000001" green="0.68235294120000001" blue="0.69803921570000005" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemGreenColor">
+            <color red="0.20392156859999999" green="0.78039215689999997" blue="0.34901960780000002" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemIndigoColor">
+            <color red="0.34509803919999998" green="0.33725490200000002" blue="0.83921568629999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemOrangeColor">
+            <color red="1" green="0.58431372550000005" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemRedColor">
+            <color red="1" green="0.23137254900000001" blue="0.18823529410000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemYellowColor">
+            <color red="1" green="0.80000000000000004" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
